@@ -14,12 +14,14 @@ export const viewport: Viewport = {
 
 const SITE = "https://usely.dev";
 
+const TITLE = "Usely.dev  |  Weather Data Feeds";
+
 export const metadata: Metadata = {
-  title: "Usely - Real-Time Prediction Market Data",
+  title: TITLE,
   description:
     "Sub-second data feeds for Kalshi & Polymarket traders. Weather, politics, crypto, macro. See reality before markets price it in.",
   openGraph: {
-    title: "Usely - Real-Time Prediction Market Data",
+    title: TITLE,
     description:
       "Sub-second data feeds for Kalshi & Polymarket traders. Weather, politics, crypto, macro.",
     type: "website",
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Usely - Real-Time Prediction Market Data",
+    title: TITLE,
     description: "Sub-second data feeds for Kalshi & Polymarket traders.",
     images: [`${SITE}/og.png`],
   },
